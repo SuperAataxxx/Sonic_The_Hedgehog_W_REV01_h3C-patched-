@@ -1,23 +1,40 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Sonic The Hedgehog (Genesis)</title>
   <style>
-    body { margin: 0; padding: 0; background: #000; overflow: hidden; height: 100vh; display: flex; align-items: center; justify-content: center; }
-    #game { width: 100vw; height: 100vh; }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background: #000;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    #game {
+      width: 100vw;
+      height: 100vh;
+    }
   </style>
 </head>
 <body>
   <div id="game"></div>
+
   <script>
     EJS_player = '#game';
     EJS_core = 'segaMD';
-    EJS_pathtodata = 'https://cdn.emulatorjs.org/stable/data/';
-    EJS_gameUrl = 'https://superaataxxx.github.io/Sonic_The_Hedgehog_W_REV01_h3C-patched-/Sonic_The_Hedgehog_W_REV01_h3C-patched-.bin';
+    EJS_gameName = 'Sonic The Hedgehog';
+    EJS_color = '#0066ff';
     EJS_startOnLoaded = true;
+    EJS_pathtodata = 'https://cdn.emulatorjs.org/stable/data/';
+    EJS_gameUrl = 'https://raw.githubusercontent.com/SuperAataxxx/Sonic_The_Hedgehog_W_REV01_h3C-patched-/main/Sonic_The_Hedgehog_W_REV01_h3C-patched-.bin';
   </script>
-  <script src="EJS_gameUrl = 'https://raw.githubusercontent.com/SuperAataxxx/Sonic_The_Hedgehog_W_REV01_h3C-patched-/main/Sonic_The_Hedgehog_W_REV01_h3C-patched-.bin';
-    "></script>
+  <script src="https://cdn.emulatorjs.org/stable/data/loader.js"></script>
 </body>
 </html>
-
